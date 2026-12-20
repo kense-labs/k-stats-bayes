@@ -1,7 +1,7 @@
 namespace stats_bayes;
 
 import std;
-import .internal.core;
+import .internal.stats_bayes_core;
 
 struct BetaPosterior {
     ok:       bool = false,
@@ -29,6 +29,6 @@ fn update_posterior(alpha: f64, beta: f64, successes: i64, trials: i64) -> BetaP
         alpha:    pa,
         beta:     pb,
         mean:     pa / (pa + pb),
-        variance: core::beta_var(pa, pb),
+        variance: stats_bayes_core::beta_var(pa, pb),
     };
 }

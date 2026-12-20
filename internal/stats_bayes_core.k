@@ -1,4 +1,4 @@
-namespace core;
+namespace stats_bayes_core;
 
 import std;
 
