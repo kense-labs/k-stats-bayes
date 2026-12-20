@@ -1,6 +1,6 @@
 # k-stats-bayes
 
-K1652 · 贝叶斯更新 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1652 · 贝叶斯更新 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 共轭 Beta-Binomial 贝叶斯后验更新器，计算后验超参数、后验均值与方差并校验先验正性与试验边界。
 
@@ -11,7 +11,7 @@ K1652 · 贝叶斯更新 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import stats_bayes;`：
 
 ```sh
-k add kense-labs/k-stats-bayes --version "^0.1.0"
+k add kense-labs/k-stats-bayes --version "^0.1.1"
 k lock
 k audit
 ```
