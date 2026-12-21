@@ -12,12 +12,12 @@ struct BetaPosterior {
     variance: f64  = 0.0,
 }
 
-fn bayes_diagnostic(rc: i64) -> const u8[:] {
+inline fn bayes_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid prior parameters or binomial counts";
 }
 
-fn update_posterior(alpha: f64, beta: f64, successes: i64, trials: i64) -> BetaPosterior {
+inline fn update_posterior(alpha: f64, beta: f64, successes: i64, trials: i64) -> BetaPosterior {
     if alpha <= 0.0 || beta <= 0.0 || trials < 0 || successes < 0 || successes > trials {
         return BetaPosterior { ok: false, rc: 1, .. };
     }
